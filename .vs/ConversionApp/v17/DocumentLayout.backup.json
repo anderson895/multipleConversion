@@ -1,0 +1,306 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\encryptanddecrypt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\encryptanddecrypt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\encryptanddecrypt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\encryptanddecrypt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\currency.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\currency.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\temperature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\temperature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\temperature.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\temperature.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\temperature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\temperature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\users.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\users.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|c:\\users\\desktop\\source\\repos\\conversionapp\\conversionapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{12BC0BFB-E150-400F-A9BC-01012324E131}|ConversionApp\\ConversionApp.csproj|solutionrelative:conversionapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "encryptAndDecrypt.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\encryptAndDecrypt.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\encryptAndDecrypt.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\encryptAndDecrypt.cs",
+              "RelativeToolTip": "ConversionApp\\encryptAndDecrypt.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAmwAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:41:24.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "users.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\users.Designer.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\users.Designer.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\users.Designer.cs",
+              "RelativeToolTip": "ConversionApp\\users.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:09:18.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "users.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\users.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\users.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\users.cs",
+              "RelativeToolTip": "ConversionApp\\users.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAcwOMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:09:22.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "temperature.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\temperature.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\temperature.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\temperature.cs",
+              "RelativeToolTip": "ConversionApp\\temperature.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:08:30.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\Form1.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\Form1.cs",
+              "RelativeToolTip": "ConversionApp\\Form1.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADgvxsAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:57:45.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "home.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\home.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\home.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\home.cs",
+              "RelativeToolTip": "ConversionApp\\home.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwCkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:55:20.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "temperature.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\temperature.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\temperature.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\temperature.cs [Design]",
+              "RelativeToolTip": "ConversionApp\\temperature.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:54:55.1Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "encryptAndDecrypt.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\encryptAndDecrypt.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\encryptAndDecrypt.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\encryptAndDecrypt.cs [Design]",
+              "RelativeToolTip": "ConversionApp\\encryptAndDecrypt.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:54:31.17Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "home.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\home.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\home.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\home.cs [Design]",
+              "RelativeToolTip": "ConversionApp\\home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:40:39.276Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "users.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\users.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\users.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\users.cs [Design]",
+              "RelativeToolTip": "ConversionApp\\users.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:53:42.654Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "currency.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\currency.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\currency.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\currency.cs",
+              "RelativeToolTip": "ConversionApp\\currency.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAmwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:33:54.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "calculator.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\calculator.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\calculator.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\calculator.cs",
+              "RelativeToolTip": "ConversionApp\\calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:38:45.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "calculator.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\calculator.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\calculator.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\calculator.cs [Design]",
+              "RelativeToolTip": "ConversionApp\\calculator.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:53:18.032Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "temperature.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\temperature.Designer.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\temperature.Designer.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\temperature.Designer.cs",
+              "RelativeToolTip": "ConversionApp\\temperature.Designer.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAgwH4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:27:16.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "currency.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\currency.Designer.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\currency.Designer.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\currency.Designer.cs",
+              "RelativeToolTip": "ConversionApp\\currency.Designer.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:35:31.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "currency.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\currency.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\currency.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\currency.cs [Design]",
+              "RelativeToolTip": "ConversionApp\\currency.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:54:04.395Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\Form1.cs",
+              "RelativeDocumentMoniker": "ConversionApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\Desktop\\source\\repos\\ConversionApp\\ConversionApp\\Form1.cs [Design]",
+              "RelativeToolTip": "ConversionApp\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:00:52.545Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
